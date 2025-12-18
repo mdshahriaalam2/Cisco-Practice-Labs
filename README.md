@@ -285,6 +285,11 @@ This project is created for educational purposes. All lab files are provided as-
 
 ## 📞 Connect & Support
 
+## 🧑‍💼 About the Author
+
+**Md Shahria Alam** - Passionate about networking education and helping others master CCNA concepts.  
+📧 mdshahriaalam2@gmail.com | 💻 Building practical labs for the networking community
+
 ### 🌟 Show Your Support
 If you find these labs helpful, please:
 - ⭐ Star this repository
@@ -301,10 +306,5 @@ If you find these labs helpful, please:
 <div align="center">
 
 ### 🎓 Happy Learning! Keep Practicing, Keep Growing! 🚀
-
-**Made with ❤️ for the networking community**
-
-[![GitHub Stars](https://img.shields.io/github/stars/mdshahriaalam2/ccna-labs?style=social)](https://github.com/mdshahriaalam2/ccna-labs)
-[![GitHub Forks](https://img.shields.io/github/forks/mdshahriaalam2/ccna-labs?style=social)](https://github.com/mdshahriaalam2/ccna-labs)
 
 </div>
